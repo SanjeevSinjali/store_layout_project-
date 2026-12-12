@@ -1,0 +1,9 @@
+store,method,products,zones,pairs,all_pairs_close_pct,strength_weighted_close_pct,useful_pairs_close_pct,cross_category_top20_pct,useful_pct,redundant_pct,incompatible_pct,mixed_zones,frozen_zones,staple_depth_pct,forced_placements
+Small departmental store,Category-based (baseline),60,6,528,66.5,69.6,71.0,50.0,69.9,15.5,14.6,0,2,11.1,0
+Small departmental store,ML clustering,60,6,528,62.7,65.1,68.0,50.0,69.9,15.5,14.6,0,2,33.3,0
+Small departmental store,Rule-based,60,6,528,68.4,71.1,68.0,50.0,69.9,15.5,14.6,4,3,44.4,0
+Small departmental store,Rule-based + constraints,60,6,528,60.6,61.9,67.8,50.0,69.9,15.5,14.6,0,1,66.7,0
+Larger departmental store,Category-based (baseline),169,12,553,56.6,60.1,59.3,40.0,69.8,15.7,14.5,0,1,6.7,0
+Larger departmental store,ML clustering,169,12,553,43.4,46.8,50.0,40.0,69.8,15.7,14.5,0,6,33.3,0
+Larger departmental store,Rule-based,169,12,553,71.8,76.0,70.5,40.0,69.8,15.7,14.5,11,8,26.7,0
+Larger departmental store,Rule-based + constraints,169,12,553,53.3,55.6,63.5,40.0,69.8,15.7,14.5,0,1,66.7,0

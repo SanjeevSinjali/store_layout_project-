@@ -1,0 +1,9 @@
+store,method,test_pairs_close_pct,test_pairs_close_std,test_useful_pairs_close_pct,test_useful_pairs_close_std
+Small departmental store,Category-based (baseline),64.4,0.8,65.7,1.1
+Small departmental store,ML clustering,61.4,2.7,65.0,3.7
+Small departmental store,Rule-based,63.9,1.5,63.5,2.3
+Small departmental store,Rule-based + constraints,57.8,0.9,60.6,1.1
+Larger departmental store,Category-based (baseline),46.7,0.5,50.6,0.6
+Larger departmental store,ML clustering,41.8,5.9,48.5,7.5
+Larger departmental store,Rule-based,53.8,2.2,54.9,1.9
+Larger departmental store,Rule-based + constraints,43.1,0.7,50.7,0.8

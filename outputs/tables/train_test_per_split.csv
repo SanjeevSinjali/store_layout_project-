@@ -1,0 +1,41 @@
+seed,store,method,test_pairs_close_pct,test_useful_pairs_close_pct
+42,Small departmental store,Category-based (baseline),65.5,67.4
+42,Small departmental store,ML clustering,61.4,67.4
+42,Small departmental store,Rule-based,62.8,61.5
+42,Small departmental store,Rule-based + constraints,58.6,62.0
+42,Larger departmental store,Category-based (baseline),47.4,50.9
+42,Larger departmental store,ML clustering,38.9,45.8
+42,Larger departmental store,Rule-based,51.7,52.9
+42,Larger departmental store,Rule-based + constraints,44.1,50.6
+7,Small departmental store,Category-based (baseline),64.8,65.5
+7,Small departmental store,ML clustering,64.4,65.6
+7,Small departmental store,Rule-based,65.3,65.6
+7,Small departmental store,Rule-based + constraints,56.7,60.2
+7,Larger departmental store,Category-based (baseline),46.9,50.4
+7,Larger departmental store,ML clustering,44.9,50.8
+7,Larger departmental store,Rule-based,57.3,57.6
+7,Larger departmental store,Rule-based + constraints,42.9,51.9
+123,Small departmental store,Category-based (baseline),63.9,64.6
+123,Small departmental store,ML clustering,63.5,68.3
+123,Small departmental store,Rule-based,65.7,66.2
+123,Small departmental store,Rule-based + constraints,57.0,59.0
+123,Larger departmental store,Category-based (baseline),46.0,49.8
+123,Larger departmental store,ML clustering,39.0,43.3
+123,Larger departmental store,Rule-based,53.0,54.9
+123,Larger departmental store,Rule-based + constraints,42.4,50.0
+2024,Small departmental store,Category-based (baseline),63.8,65.8
+2024,Small departmental store,ML clustering,60.5,64.7
+2024,Small departmental store,Rule-based,63.6,62.9
+2024,Small departmental store,Rule-based + constraints,57.7,60.8
+2024,Larger departmental store,Category-based (baseline),46.7,51.3
+2024,Larger departmental store,ML clustering,50.5,60.5
+2024,Larger departmental store,Rule-based,52.3,53.2
+2024,Larger departmental store,Rule-based + constraints,42.5,50.0
+99,Small departmental store,Category-based (baseline),63.8,65.0
+99,Small departmental store,ML clustering,57.4,58.9
+99,Small departmental store,Rule-based,62.3,61.1
+99,Small departmental store,Rule-based + constraints,58.8,60.9
+99,Larger departmental store,Category-based (baseline),46.4,50.4
+99,Larger departmental store,ML clustering,35.5,41.9
+99,Larger departmental store,Rule-based,54.5,55.9
+99,Larger departmental store,Rule-based + constraints,43.6,51.0

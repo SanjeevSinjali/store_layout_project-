@@ -1,0 +1,6 @@
+min_support,itemsets_found,apriori_seconds,fpgrowth_seconds,fpgrowth_speedup,same_results
+0.02,122,0.011,0.0446,0.25,True
+0.01,333,0.0227,0.0576,0.39,True
+0.0075,531,0.0351,0.0671,0.52,True
+0.005,1001,0.0594,0.1311,0.45,True
+0.0025,2960,0.231,0.1882,1.23,True

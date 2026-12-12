@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "baskets": 9835,
+    "unique_products": 169,
+    "average_basket_size": 4.41,
+    "single_item_baskets_pct": 22.0
+  },
+  "thresholds": {
+    "min_support": 0.005,
+    "min_confidence": 0.1
+  },
+  "rules": 721,
+  "product_pairs": 553,
+  "train_test": {
+    "splits": 5,
+    "train_baskets": 7868,
+    "test_baskets": 1967,
+    "pairs_learned": 555.8,
+    "rules_confirmed_pct": 90.7,
+    "rules_confirmed_std": 2.4,
+    "rules_hit_rate_pct": 26.9,
+    "rules_hit_rate_std": 0.5,
+    "popularity_hit_rate_pct": 25.9,
+    "popularity_hit_rate_std": 0.9
+  }
+}

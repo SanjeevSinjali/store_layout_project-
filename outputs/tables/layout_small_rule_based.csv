@@ -1,0 +1,61 @@
+zone,distance_from_entrance,zone_type,item,category,staple
+Zone 1,0,food,ham,Meat & fish,False
+Zone 1,0,food,white bread,Bakery,False
+Zone 1,0,food,berries,Fruit & vegetables,False
+Zone 1,0,food,whipped/sour cream,Dairy & eggs,False
+Zone 1,0,food,hygiene articles,Personal care,False
+Zone 1,0,food,napkins,Household & cleaning,False
+Zone 1,0,food,chicken,Meat & fish,False
+Zone 1,0,food,frozen vegetables,Frozen,False
+Zone 1,0,food,sausage,Meat & fish,False
+Zone 1,0,food,sliced cheese,Dairy & eggs,False
+Zone 1,0,food,beef,Meat & fish,False
+Zone 1,0,food,root vegetables,Fruit & vegetables,False
+Zone 2,1,food,chocolate,Snacks & sweets,False
+Zone 2,1,food,waffles,Snacks & sweets,False
+Zone 2,1,food,long life bakery product,Bakery,False
+Zone 2,1,food,oil,Packaged food,False
+Zone 2,1,food,hard cheese,Dairy & eggs,False
+Zone 2,1,food,meat,Meat & fish,False
+Zone 2,1,food,frankfurter,Meat & fish,False
+Zone 2,1,food,pastry,Bakery,False
+Zone 2,1,food,brown bread,Bakery,False
+Zone 2,1,food,shopping bags,Other non-food,False
+Zone 2,1,food,rolls/buns,Bakery,False
+Zone 2,1,food,coffee,Drinks,False
+Zone 3,1,food,onions,Fruit & vegetables,False
+Zone 3,1,food,curd,Dairy & eggs,False
+Zone 3,1,food,dessert,Dairy & eggs,False
+Zone 3,1,food,grapes,Fruit & vegetables,False
+Zone 3,1,food,tropical fruit,Fruit & vegetables,False
+Zone 3,1,food,pip fruit,Fruit & vegetables,False
+Zone 3,1,food,pork,Meat & fish,False
+Zone 3,1,food,fruit/vegetable juice,Drinks,False
+Zone 3,1,food,cream cheese,Dairy & eggs,False
+Zone 3,1,food,butter milk,Dairy & eggs,False
+Zone 3,1,food,other vegetables,Fruit & vegetables,False
+Zone 3,1,food,yogurt,Dairy & eggs,False
+Zone 4,2,food,margarine,Dairy & eggs,False
+Zone 4,2,food,sugar,Packaged food,False
+Zone 4,2,food,butter,Dairy & eggs,False
+Zone 4,2,food,domestic eggs,Dairy & eggs,False
+Zone 4,2,food,citrus fruit,Fruit & vegetables,False
+Zone 4,2,food,bottled water,Drinks,False
+Zone 4,2,food,uht-milk,Dairy & eggs,False
+Zone 4,2,food,whole milk,Dairy & eggs,False
+Zone 4,2,food,cat food,Household & cleaning,False
+Zone 4,2,food,frozen meals,Frozen,False
+Zone 4,2,food,detergent,Household & cleaning,False
+Zone 4,2,food,bottled beer,Drinks,False
+Zone 5,2,food,salty snack,Snacks & sweets,False
+Zone 5,2,food,hamburger meat,Meat & fish,False
+Zone 5,2,food,candy,Snacks & sweets,False
+Zone 5,2,food,soda,Drinks,False
+Zone 5,2,food,specialty bar,Snacks & sweets,False
+Zone 5,2,food,beverages,Drinks,False
+Zone 5,2,food,chewing gum,Snacks & sweets,False
+Zone 5,2,food,ice cream,Frozen,False
+Zone 5,2,food,specialty chocolate,Snacks & sweets,False
+Zone 5,2,food,canned beer,Drinks,False
+Zone 6,3,food,misc. beverages,Drinks,False
+Zone 6,3,food,newspapers,Other non-food,False

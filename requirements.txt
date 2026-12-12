@@ -1,0 +1,6 @@
+pandas
+mlxtend
+networkx
+matplotlib
+plotly
+streamlit

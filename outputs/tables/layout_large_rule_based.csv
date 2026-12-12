@@ -1,0 +1,170 @@
+zone,distance_from_entrance,zone_type,item,category,staple
+Zone 1,0,food,ham,Meat & fish,False
+Zone 1,0,food,white bread,Bakery,False
+Zone 1,0,food,herbs,Fruit & vegetables,False
+Zone 1,0,food,root vegetables,Fruit & vegetables,False
+Zone 1,0,food,berries,Fruit & vegetables,False
+Zone 1,0,food,whipped/sour cream,Dairy & eggs,False
+Zone 1,0,food,hygiene articles,Personal care,False
+Zone 1,0,food,napkins,Household & cleaning,False
+Zone 1,0,food,chicken,Meat & fish,False
+Zone 1,0,food,frozen vegetables,Frozen,False
+Zone 1,0,food,sausage,Meat & fish,False
+Zone 1,0,food,sliced cheese,Dairy & eggs,False
+Zone 1,0,food,beef,Meat & fish,False
+Zone 1,0,food,chocolate,Snacks & sweets,False
+Zone 1,0,food,waffles,Snacks & sweets,False
+Zone 1,0,food,long life bakery product,Bakery,False
+Zone 1,0,food,onions,Fruit & vegetables,False
+Zone 2,1,food,margarine,Dairy & eggs,False
+Zone 2,1,food,sugar,Packaged food,False
+Zone 2,1,food,butter,Dairy & eggs,False
+Zone 2,1,food,domestic eggs,Dairy & eggs,False
+Zone 2,1,food,curd,Dairy & eggs,False
+Zone 2,1,food,dessert,Dairy & eggs,False
+Zone 2,1,food,grapes,Fruit & vegetables,False
+Zone 2,1,food,tropical fruit,Fruit & vegetables,False
+Zone 2,1,food,pip fruit,Fruit & vegetables,False
+Zone 2,1,food,pork,Meat & fish,False
+Zone 2,1,food,soft cheese,Dairy & eggs,False
+Zone 2,1,food,yogurt,Dairy & eggs,False
+Zone 2,1,food,other vegetables,Fruit & vegetables,False
+Zone 2,1,food,fruit/vegetable juice,Drinks,False
+Zone 2,1,food,cream cheese,Dairy & eggs,False
+Zone 2,1,food,butter milk,Dairy & eggs,False
+Zone 2,1,food,citrus fruit,Fruit & vegetables,False
+Zone 3,1,food,oil,Packaged food,False
+Zone 3,1,food,hard cheese,Dairy & eggs,False
+Zone 3,1,food,meat,Meat & fish,False
+Zone 3,1,food,frankfurter,Meat & fish,False
+Zone 3,1,food,pastry,Bakery,False
+Zone 3,1,food,brown bread,Bakery,False
+Zone 3,1,food,shopping bags,Other non-food,False
+Zone 3,1,food,rolls/buns,Bakery,False
+Zone 3,1,food,coffee,Drinks,False
+Zone 3,1,food,newspapers,Other non-food,False
+Zone 3,1,food,canned beer,Drinks,False
+Zone 3,1,food,ready soups,Packaged food,False
+Zone 3,1,food,whisky,Drinks,False
+Zone 3,1,food,sound storage medium,Other non-food,False
+Zone 4,2,food,salty snack,Snacks & sweets,False
+Zone 4,2,food,baking powder,Packaged food,False
+Zone 4,2,food,whole milk,Dairy & eggs,False
+Zone 4,2,food,bottled water,Drinks,False
+Zone 4,2,food,uht-milk,Dairy & eggs,False
+Zone 4,2,food,cat food,Household & cleaning,False
+Zone 4,2,food,flour,Packaged food,False
+Zone 4,2,food,pickled vegetables,Packaged food,False
+Zone 4,2,food,frozen meals,Frozen,False
+Zone 4,2,food,processed cheese,Dairy & eggs,False
+Zone 4,2,food,soda,Drinks,False
+Zone 4,2,food,detergent,Household & cleaning,False
+Zone 4,2,food,bottled beer,Drinks,False
+Zone 4,2,food,dishes,Household & cleaning,False
+Zone 4,2,food,candy,Snacks & sweets,False
+Zone 4,2,food,mustard,Packaged food,False
+Zone 4,2,food,misc. beverages,Drinks,False
+Zone 5,2,food,hamburger meat,Meat & fish,False
+Zone 5,2,food,canned fish,Packaged food,False
+Zone 5,2,food,beverages,Drinks,False
+Zone 5,2,food,pet care,Household & cleaning,False
+Zone 5,2,food,specialty cheese,Dairy & eggs,False
+Zone 5,2,food,popcorn,Snacks & sweets,False
+Zone 5,2,food,dental care,Personal care,False
+Zone 5,2,food,cleaner,Household & cleaning,False
+Zone 5,2,food,light bulbs,Household & cleaning,False
+Zone 5,2,food,artif. sweetener,Packaged food,False
+Zone 5,2,food,soap,Personal care,False
+Zone 5,2,food,specialty vegetables,Fruit & vegetables,False
+Zone 5,2,food,salad dressing,Packaged food,False
+Zone 6,2,food,frozen fish,Frozen,False
+Zone 6,2,food,white wine,Drinks,False
+Zone 6,2,food,canned vegetables,Packaged food,False
+Zone 6,2,food,photo/film,Other non-food,False
+Zone 6,2,food,house keeping products,Household & cleaning,False
+Zone 6,2,food,zwieback,Bakery,False
+Zone 6,2,food,cereals,Packaged food,False
+Zone 6,2,food,curd cheese,Dairy & eggs,False
+Zone 6,2,food,brandy,Drinks,False
+Zone 6,2,food,canned fruit,Packaged food,False
+Zone 6,2,food,cooking chocolate,Snacks & sweets,False
+Zone 6,2,food,organic products,Other,False
+Zone 6,2,food,make up remover,Personal care,False
+Zone 7,3,food,cake bar,Snacks & sweets,False
+Zone 7,3,food,pasta,Packaged food,False
+Zone 7,3,food,semi-finished bread,Bakery,False
+Zone 7,3,food,pot plants,Other non-food,False
+Zone 7,3,food,specialty bar,Snacks & sweets,False
+Zone 7,3,food,chewing gum,Snacks & sweets,False
+Zone 7,3,food,ice cream,Frozen,False
+Zone 7,3,food,specialty chocolate,Snacks & sweets,False
+Zone 7,3,food,tea,Drinks,False
+Zone 7,3,food,nut snack,Snacks & sweets,False
+Zone 7,3,food,tidbits,Snacks & sweets,False
+Zone 7,3,food,honey,Packaged food,False
+Zone 7,3,food,toilet cleaner,Household & cleaning,False
+Zone 8,3,food,frozen dessert,Frozen,False
+Zone 8,3,food,seasonal products,Other,False
+Zone 8,3,food,salt,Packaged food,False
+Zone 8,3,food,mayonnaise,Packaged food,False
+Zone 8,3,food,turkey,Meat & fish,False
+Zone 8,3,food,soups,Packaged food,False
+Zone 8,3,food,sparkling wine,Drinks,False
+Zone 8,3,food,liver loaf,Meat & fish,False
+Zone 8,3,food,specialty fat,Packaged food,False
+Zone 8,3,food,snack products,Snacks & sweets,False
+Zone 8,3,food,pudding powder,Packaged food,False
+Zone 8,3,food,decalcifier,Household & cleaning,False
+Zone 8,3,food,baby cosmetics,Personal care,False
+Zone 9,3,food,frozen potato products,Frozen,False
+Zone 9,3,food,packaged fruit/vegetables,Fruit & vegetables,False
+Zone 9,3,food,dish cleaner,Household & cleaning,False
+Zone 9,3,food,sweet spreads,Packaged food,False
+Zone 9,3,food,instant food products,Packaged food,False
+Zone 9,3,food,vinegar,Packaged food,False
+Zone 9,3,food,sauces,Packaged food,False
+Zone 9,3,food,male cosmetics,Personal care,False
+Zone 9,3,food,skin care,Personal care,False
+Zone 9,3,food,fish,Meat & fish,False
+Zone 9,3,food,organic sausage,Meat & fish,False
+Zone 9,3,food,cream,Dairy & eggs,False
+Zone 9,3,food,bags,Other non-food,False
+Zone 10,4,food,frozen fruits,Frozen,False
+Zone 10,4,food,cling film/bags,Other non-food,False
+Zone 10,4,food,flower (seeds),Other non-food,False
+Zone 10,4,food,chocolate marshmallow,Snacks & sweets,False
+Zone 10,4,food,liquor (appetizer),Drinks,False
+Zone 10,4,food,finished products,Packaged food,False
+Zone 10,4,food,softener,Household & cleaning,False
+Zone 10,4,food,rum,Drinks,False
+Zone 10,4,food,abrasive cleaner,Household & cleaning,False
+Zone 10,4,food,potato products,Fruit & vegetables,False
+Zone 10,4,food,cocoa drinks,Drinks,False
+Zone 10,4,food,hair spray,Personal care,False
+Zone 10,4,food,kitchen utensil,Household & cleaning,False
+Zone 11,4,food,frozen chicken,Frozen,False
+Zone 11,4,food,spread cheese,Dairy & eggs,False
+Zone 11,4,food,condensed milk,Packaged food,False
+Zone 11,4,food,candles,Household & cleaning,False
+Zone 11,4,food,rice,Packaged food,False
+Zone 11,4,food,female sanitary products,Personal care,False
+Zone 11,4,food,jam,Packaged food,False
+Zone 11,4,food,ketchup,Packaged food,False
+Zone 11,4,food,nuts/prunes,Snacks & sweets,False
+Zone 11,4,food,cookware,Household & cleaning,False
+Zone 11,4,food,prosecco,Drinks,False
+Zone 11,4,food,rubbing alcohol,Personal care,False
+Zone 11,4,food,preservation products,Household & cleaning,False
+Zone 12,5,food,red/blush wine,Drinks,False
+Zone 12,5,food,liquor,Drinks,False
+Zone 12,5,food,roll products,Bakery,False
+Zone 12,5,food,dog food,Household & cleaning,False
+Zone 12,5,food,instant coffee,Drinks,False
+Zone 12,5,food,kitchen towels,Household & cleaning,False
+Zone 12,5,food,spices,Packaged food,False
+Zone 12,5,food,meat spreads,Meat & fish,False
+Zone 12,5,food,syrup,Packaged food,False
+Zone 12,5,food,bathroom cleaner,Household & cleaning,False
+Zone 12,5,food,flower soil/fertilizer,Other non-food,False
+Zone 12,5,food,liqueur,Drinks,False
+Zone 12,5,food,baby food,Packaged food,False
